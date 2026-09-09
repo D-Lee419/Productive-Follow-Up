@@ -3,7 +3,6 @@
 Annotated datasets, annotation guidelines, and the trained predictor for the paper:
 
 > **Productive Follow-Up: A Behavior-Grounded Signal for Evaluating LLM Tutor Feedback.**
-> Dong Li, Zhi Liu, Qilei Li, Zhifeng Wang, Jianwen Sun. *Smart Learning Environments* (under review).
 
 PFU is a behavior-grounded evaluation signal for LLM tutor feedback, read from the student's turn immediately after a tutor reply: whether the student keeps the work in hand (*productive*) or turns it over to the tutor (*dependency*).
 
